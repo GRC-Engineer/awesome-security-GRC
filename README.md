@@ -154,7 +154,11 @@ The [Rapid Risk Analysis (RRA) methodology](https://infosec.mozilla.org/guidelin
 
 [riskquant](https://github.com/Netflix-Skunkworks/riskquant) is a python library used for risk quantification. It can be used to do cool things like calculate annualized loss and generate loss exceedance curve charts.
 
-You can use it to assess individual risks or even build automation to run calculations and build charts for all risks where data are available. For example, you can set up a GitHub Action to pull risks from your GRC tool, get the data to run the calculations, and put the results back into your GRC tool.
+You can use it to assess individual risks or even build automation to run calculations and build charts for all risks where data are available. For example, you can set up a GitHub Action to pull risks from your GRC tool, get the data to run the calculations, and put the results back into your GRC tool. 
+
+#### ISO 27001 Risk Assessment Template
+
+[ISO 27001 Risk Assessment Template](https://standardsunlimited.com/iso-27001-risk-assessment-template/) is a free Excel risk register for ISO/IEC 27001:2022. It includes defined risk and acceptance criteria, a 5x5 likelihood and impact matrix, confidentiality, integrity and availability scoring, risk treatment and residual risk, and worked examples mapped to Annex A controls.
 
 ## :gun: Audit & Compliance
 
