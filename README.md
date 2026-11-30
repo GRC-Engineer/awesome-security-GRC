@@ -149,6 +149,8 @@ The [Rapid Risk Analysis (RRA) methodology](https://infosec.mozilla.org/guidelin
   * API available, which gives a lot of options for integration and automation
   * Customizable and extensible with an open format and simple syntax (for custom framework or personalized matrix)
   * Open-source first and Very active community 
+* [*ACORD 25 COI Tracker CLI*](https://github.com/hanzili/acord25-coi-tracker-cli)
+  * Zero-dependency MIT Node.js CLI and ESM library for auditing third-party vendor ACORD 25 Certificate of Insurance compliance across 4 policy lines (CGL, Auto, Umbrella, Workers' Comp), ISO endorsement checks, and renewal `.ics` calendar exports.
 
 #### Netflix's riskquant
 
