@@ -185,7 +185,7 @@ Added to that, each country would have specific cybersecurity regulations and st
 
 ### :mag: Audit & Compliance Tools
 
-- [Agent Index](https://theagentindex.io) - Free, source-verified directory and CC BY 4.0 open dataset ([agents.json](https://theagentindex.io/agents.json) & [auditors.json](https://theagentindex.io/auditors.json), DOI: [10.5281/zenodo.23604511](https://doi.org/10.5281/zenodo.23604511)) of AI agents for GRC, security, and risk, plus accredited audit firms (SOC 2, ISO 27001, ISO 42001, PCI DSS, HITRUST, FedRAMP, CMMC, CERT-In). Includes a [SOC 2 Automation Buyer's Guide](https://theagentindex.io/guides/soc2-buyers-guide/).
+- [Agent Index](https://theagentindex.io) - Free, sourced directory and CC BY 4.0 open dataset ([agents.json](https://theagentindex.io/agents.json) & [auditors.json](https://theagentindex.io/auditors.json), DOI: [10.5281/zenodo.23604511](https://doi.org/10.5281/zenodo.23604511)) of AI agents for GRC, security, and risk, plus audit firms (SOC 2, ISO 27001, ISO 42001, PCI DSS, HITRUST, FedRAMP, CMMC, CERT-In), each labelled as independently checked by Agent Index or registry-listed. Includes a [SOC 2 Automation Buyer's Guide](https://theagentindex.io/guides/soc2-buyers-guide/).
 
 # :books: Books
 
