@@ -291,6 +291,11 @@ Added to that, each country would have specific cybersecurity regulations and st
 * [*Minimslist Risk Management*](https://github.com/magoo/minimalist-risk-management)
   * Ryan McGeehan, a founder/advisor for HackerOne, has developed minimalist documentation to describe a simple risk management program.
 
+* [*GLEIF LEI Corporate Entities MCP*](https://github.com/theluckystrike/gleif-lei-corporate-entities-mcp)
+  * Open-source Model Context Protocol server for live GLEIF Legal Entity Identifier lookups, KYB verification, corporate parent and child hierarchies, and ISIN or BIC mapping.
+* [*OSV Supply Chain Vulnerabilities MCP*](https://github.com/theluckystrike/osv-supply-chain-vulnerabilities-mcp)
+  * Open-source Model Context Protocol server querying Google OSV.dev for software supply chain advisories, batch package checks, commit SHA lookups, and fixed version resolution.
+
 # :microphone: Podcasts
 
 * [*The SecureWorld Sessions*](https://podcasts.apple.com/us/podcast/the-secureworld-sessions/id1478674556)
