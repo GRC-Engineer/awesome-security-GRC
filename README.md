@@ -327,6 +327,8 @@ Added to that, each country would have specific cybersecurity regulations and st
 
 Probably [the only resource you'll need](https://pauljerimy.com/security-certification-roadmap/) for certifications. Paul Jerimy has done an incredible job with input from lots of practitioners and experts in InfoSec. If one certification had to be mentioned, it would be the CISSP for obvious reasons (:heavy_dollar_sign::heavy_dollar_sign::heavy_dollar_sign:).
 
+- [VoraPrep Open Licensure & Certification Directory](https://voraprep.com/licensure-directory) - Free, ad-free compendium comparing exam fees, blueprint weights, test vendors, and CPE renewal cycles across GRC, audit, and security certifications (CISA, CISM, CRISC, CISSP, CCSP, CompTIA Security+, CIPP/US, CIA), backed by a [CC-BY-4.0 open dataset](https://github.com/rob637/us-licensure-open-data).
+
 # :triangular_ruler: The Knowledge Trifecta
 
 **We are offered jobs but we have a career.** We're the only one accountable for our career path and the best way to make the best of this is to continuously learn.
