@@ -149,6 +149,11 @@ The [Rapid Risk Analysis (RRA) methodology](https://infosec.mozilla.org/guidelin
   * API available, which gives a lot of options for integration and automation
   * Customizable and extensible with an open format and simple syntax (for custom framework or personalized matrix)
   * Open-source first and Very active community 
+* [*PolicyCortex*](https://policycortex.com)
+  * Cloud governance, Continuous ATO, Enterprise GRC, FinOps, and AI governance platform with an open-source read-only [MCP server](https://github.com/PolicyCortex/policycortex-mcp)
+  * Maps controls across NIST SP 800-53 Rev. 5, NIST SP 800-171 Rev. 2/3, CMMC, FedRAMP 20x, SOC 2, ISO 27001, HIPAA, and PCI-DSS
+  * Cryptographic SHA3-256 hash-chained evidence verification, native OSCAL 1.1.2 import/export, and bidirectional eMASS POA&M workflows
+  * Authless public sample ATO review endpoint (`https://api.policycortex.com/mcp`) for inspecting POA&Ms and verifying evidence chains
 
 #### Netflix's riskquant
 
