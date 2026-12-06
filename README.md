@@ -170,6 +170,7 @@ Well...  There are a lot.  Your organization likely uses some of these, but cert
 
 * :bank: Sarbanes-Oxley Act - [SOX](https://www.congress.gov/bill/107th-congress/house-bill/3763)
 * :euro: General Data Protection Regulation - [GDPR](https://gdpr-info.eu/)
+* :nigeria: Nigeria Data Protection Act 2023 & GAID 2025 - [Open Schedule 2 CAR Checklist & CLI](https://github.com/NijTeck/ndpa-gaid-2025-checklist) | [Read-Only MCP Server](https://github.com/NijTeck/estreat-ndpa-mcp) | [Estreat Guides](https://estreat.ng/guides/ndpc-car-checklist-2027/)
 * :credit_card: Payment Card Industry Data Security Standard - [PCI-DSS](https://www.pcisecuritystandards.org/)
 * :hospital: Health Insurance Portability and Accountability Act - [HIPAA](https://www.hhs.gov/hipaa/index.html)
 * :white_flag: International Organisation for Standardization's Information Security Management Standard - [ISO 27001](https://www.iso.org/isoiec-27001-information-security.html)
