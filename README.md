@@ -149,6 +149,8 @@ The [Rapid Risk Analysis (RRA) methodology](https://infosec.mozilla.org/guidelin
   * API available, which gives a lot of options for integration and automation
   * Customizable and extensible with an open format and simple syntax (for custom framework or personalized matrix)
   * Open-source first and Very active community 
+* [*TrustSheet*](https://github.com/mightypi0301-netizen/trustsheet)
+  * Local-first security questionnaire drafter (Node.js CLI + offline HTML workbench). Drafts answers from an approved control library and cites the control, source policy and framework mapping for each answer.
 
 #### Netflix's riskquant
 
