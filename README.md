@@ -155,6 +155,7 @@ The [Rapid Risk Analysis (RRA) methodology](https://infosec.mozilla.org/guidelin
 [riskquant](https://github.com/Netflix-Skunkworks/riskquant) is a python library used for risk quantification. It can be used to do cool things like calculate annualized loss and generate loss exceedance curve charts.
 
 You can use it to assess individual risks or even build automation to run calculations and build charts for all risks where data are available. For example, you can set up a GitHub Action to pull risks from your GRC tool, get the data to run the calculations, and put the results back into your GRC tool.
+- [Vestige](https://github.com/samvallad33/vestige) - Local Rust control plane for AI coding agents that blocks risky tool calls before execution, keeps signed Strata audit logs, and produces offline Ed25519 DSSE PR proofs.
 
 ## :gun: Audit & Compliance
 
