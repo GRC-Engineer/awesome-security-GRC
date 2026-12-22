@@ -150,6 +150,9 @@ The [Rapid Risk Analysis (RRA) methodology](https://infosec.mozilla.org/guidelin
   * Customizable and extensible with an open format and simple syntax (for custom framework or personalized matrix)
   * Open-source first and Very active community 
 
+* [*SignetRoom CLI*](https://github.com/karimdjermoun-svg/signetroom-cli)
+  * MIT-licensed CLI, GitHub Action, and MCP server for cryptographic B2B domain trust posture verification (TLS, HSTS, CSP, SPF, DMARC, CAA, DNSSEC, and security.txt) for vendor security reviews and continuous compliance.
+
 #### Netflix's riskquant
 
 [riskquant](https://github.com/Netflix-Skunkworks/riskquant) is a python library used for risk quantification. It can be used to do cool things like calculate annualized loss and generate loss exceedance curve charts.
