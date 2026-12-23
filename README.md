@@ -149,6 +149,8 @@ The [Rapid Risk Analysis (RRA) methodology](https://infosec.mozilla.org/guidelin
   * API available, which gives a lot of options for integration and automation
   * Customizable and extensible with an open format and simple syntax (for custom framework or personalized matrix)
   * Open-source first and Very active community 
+* [BidFlat Auditor](https://github.com/amarpatel-svg/bidflat-auditor)
+  * Client-side browser QA checker (MIT) for multi-tab `.xlsx` security questionnaires and RFPs; flags blank answers, missing evidence on tabs with an evidence column, cross-tab duplicates, hidden tabs, and formula cells with formula-escaped CSV export.
 
 #### Netflix's riskquant
 
