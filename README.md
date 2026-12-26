@@ -174,6 +174,7 @@ Well...  There are a lot.  Your organization likely uses some of these, but cert
 * :hospital: Health Insurance Portability and Accountability Act - [HIPAA](https://www.hhs.gov/hipaa/index.html)
 * :white_flag: International Organisation for Standardization's Information Security Management Standard - [ISO 27001](https://www.iso.org/isoiec-27001-information-security.html)
 * :computer: Systems and Organization Controls for Service Organizations: Trust Services Criteria - [SOC2](https://www.aicpa.org/interestareas/frc/assuranceadvisoryservices/aicpasoc2report.html)
+* :left_right_arrow: SOC 2 vs ISO 27001 - independent comparison of readiness paths, cost and timeline - [Baseline Ready](https://baselineready.com/soc-2-vs-iso-27001/)
 * ☁️ Federal Risk and Authorization Management Program - [FedRAMP](https://www.fedramp.gov/)
 * :statue_of_liberty: Federal Information Security Modernization Act - [FISMA](https://www.cisa.gov/federal-information-security-modernization-act)
 * :oncoming_police_car: Security and Privacy Controls for Information Systems and Organizations - [NIST SP 800-53 Rev. 5](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
