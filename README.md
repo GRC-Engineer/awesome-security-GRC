@@ -149,6 +149,11 @@ The [Rapid Risk Analysis (RRA) methodology](https://infosec.mozilla.org/guidelin
   * API available, which gives a lot of options for integration and automation
   * Customizable and extensible with an open format and simple syntax (for custom framework or personalized matrix)
   * Open-source first and Very active community 
+* [*Sampati*](https://github.com/VayuX-Systems/Sampati-CE)
+  * India-first, local-first open-source compliance automation platform (AGPL-3.0)
+  * Self-hosted with Docker; Rust core and Next.js dashboard
+  * Pre-installed framework packs: DPDP, CERT-In, ISO 27001, NIST CSF, CIS, GDPR, Essential Eight, IT SPDI
+  * Plugin SDK and marketplace for platform and compliance plugins
 
 #### Netflix's riskquant
 
