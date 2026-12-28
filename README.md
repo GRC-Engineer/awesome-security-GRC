@@ -290,6 +290,8 @@ Added to that, each country would have specific cybersecurity regulations and st
 
 * [*Minimslist Risk Management*](https://github.com/magoo/minimalist-risk-management)
   * Ryan McGeehan, a founder/advisor for HackerOne, has developed minimalist documentation to describe a simple risk management program.
+* [*Formal Compliance CLI*](https://github.com/NeuramanceHQ/formal-compliance-cli)
+  * MIT-licensed zero-dependency CLI bundling 5 freestanding 0-import Idris 2 Wasm64 statutory compliance gates (IRS IRIS 1099, CMS-0057-F FHIR, OSHA ITA 300A, EU CRA, EU AI Act) with SARIF 2.1.0 output and zero PII/PHI egress.
 
 # :microphone: Podcasts
 
