@@ -288,6 +288,8 @@ Added to that, each country would have specific cybersecurity regulations and st
 
 # :octocat: Repositories
 
+* [*BackupCert*](https://github.com/zybric/backupcert)
+  * Zero-egress MIT-licensed CLI for automating PostgreSQL backup restore drills inside an isolated `--network none` Docker container, with table row-count and read-only SQL assertions, RTO measurement, and offline-verifiable Ed25519 compliance evidence (SOC 2 A1.2, ISO 27001 8.13, EU DORA Art. 12).
 * [*Minimslist Risk Management*](https://github.com/magoo/minimalist-risk-management)
   * Ryan McGeehan, a founder/advisor for HackerOne, has developed minimalist documentation to describe a simple risk management program.
 
